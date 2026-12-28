@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+
+        <!--El XML lo hice a mano, igual que la página y la hoja de estilo.
+        En fin. Este es el carapacho para RSS. Todo lo que tienes que hacer
+        es copiar el enlace y meterlo a tu lector de RSS. Y san seacabó.-->
+
+        <title>La Página de JSSM</title>
+        <subtitle>100% EN Español. Definitivamente en no el mejor lgar para alojar sitios web. De los pocos que aparentemente cuentan con un servicio de RSS.</subtitle>
+        <link rel="self" type="application/atom+xml" href="https://webJssmSosa.github.io/feed/" />
+        <link rel="alternate" type="text/html" href="https://webJssmSosa.github.io" />
+        <id>https://webJssmSosa.github.io/feed/</id>
+        <rights>CC BY-SA 4.0 (salvo excepciones) "JSSM" Sosa, 2026</rights>
+        <lastBuildDate>Sun, 27 Dec 2026 21:59:00 -0500</lastBuildDate>
+        <pubDate>Sun, 27 Dec 2026 21:59:00 -0500</pubDate>
+
+    </channel>
+</rss>
