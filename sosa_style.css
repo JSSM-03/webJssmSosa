@@ -1,0 +1,154 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+lite-youtube {
+  --lite-youtube-frame-shadow-visible: no;
+}
+
+/*En este caso, el 'padding'
+lo lleva el texto*/
+h1 {
+    padding: 15px;
+    font-size: 32px;
+    font-weight: normal;
+    font-family:'Franklin Gothic Demi Cond', Helvetica, sans-serif;
+    line-height: 75%;
+}
+
+.hP {
+    font-size: 60px; line-height: 75%; padding: 18px;
+}
+
+.hSub {
+    font-family:'Franklin Gothic Medium', Helvetica, sans-serif; padding: 18px;
+}
+
+h2 {
+    padding: 18px;
+    font-family:'Franklin Gothic Demi Cond', Helvetica, sans-serif;
+}
+
+h3 {
+    padding: 18px;
+    font-family:'Franklin Gothic Medium Cond', Helvetica, sans-serif;
+}
+
+h4 {
+    padding: 15px;
+    font-size: 20px;
+    font-style: italic;
+    font-family:'Franklin Gothic Medium', Helvetica, sans-serif;
+}
+
+p {
+    font-family: 'Franklin Gothic Book', 'Libre Franklin', Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 150%;
+        /*Interlineado 1.5*/
+    padding: 15px;
+    text-align: justify;
+    text-wrap: pretty;
+    hyphenate-limit-chars: 6;
+    
+}
+
+code {
+    font-family: Inconsolata;
+    padding-left: 5px;
+    padding-right: 5px;
+    color:#63c414;
+    background-color: black;
+}
+
+.nota {
+    font-family: 'Franklin Gothic Book', Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+strong.a {
+    font-weight: normal;
+    font-family: 'Franklin Gothic Medium', Helvetica, sans-serif;
+}
+
+strong.b {
+    font-weight: normal;
+    text-decoration-line: underline;
+    font-family: 'Franklin Gothic Demi', Helvetica, sans-serif;
+}
+
+/*Pieza clave de la estructura de la otra página.
+Ergo, de esta página también*/
+table {
+    border-collapse: collapse;
+}
+
+#fondo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    display: block;
+    /*Toda Imñagen de Fondo se establecerá por el atributo "style" en HTML.*/
+    background-size: cover;
+    background-position: 0%;
+    
+}
+
+#legal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6.5px;
+    background-color: black;
+    p{color: white;}
+}
+
+#logo {
+    width: 185px;
+    height: 370px;
+}
+
+#lienzo {
+    width: 555px;
+    height: 505px;
+    overflow: scroll;
+    background-color: #eee6ba;
+}
+
+#menu {
+    width: 555px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.boton { /*Extraído de otro archivo .css, sin el 'padding'*/
+    width: 185px;
+    height: 185px;
+    overflow: scroll;
+}
+
+/*Enlaces*/
+
+a:link {
+    text-decoration: none;
+	color: #00b050;
+}
+
+a:visited {
+    text-decoration: none;
+	color: #00b050;
+}
+
+a:hover {
+    text-decoration: none;
+	color: #63c414;
+}
+
+a:active {
+    text-decoration: none;
+	color: #ffcc33;
+}
